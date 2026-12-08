@@ -1,0 +1,54 @@
+{
+  "executed_code_cells": 31,
+  "evidence_checks": {
+    "fixed": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "overlap": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "recursive": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "noaa_recursive": [
+      false,
+      true,
+      true
+    ],
+    "noaa_semantic": [
+      true,
+      true,
+      true
+    ],
+    "child": [
+      false,
+      false,
+      true
+    ],
+    "parent": [
+      true,
+      true,
+      true
+    ]
+  },
+  "versions": {
+    "llama-index-core": "0.14.26",
+    "llama-index-embeddings-huggingface": "0.9.0",
+    "langchain-text-splitters": "1.2.0",
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.57.6",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "execution": "ordered cells through in-process IPython; optional regeneration disabled; Haystack snippet not executed"
+}

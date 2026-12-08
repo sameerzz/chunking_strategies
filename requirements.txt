@@ -1,0 +1,7 @@
+llama-index-core
+llama-index-embeddings-huggingface
+langchain-text-splitters
+pandas
+numpy
+torch
+transformers>=4.44,<5

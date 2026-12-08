@@ -1,0 +1,10 @@
+The following passage is about Sir Isaac Newton. Extract self-contained atomic factual statements. Replace "he", "his", "him" with Sir Isaac Newton only when they refer to him. Split compound facts into separate statements. Preserve details and qualifications. Do not add facts. Return only a JSON list of strings.
+
+PASSAGE:
+He made a windmill and placed it on the top of his home, the wind putting it in motion. When there was no wind, a novel expedient was resorted to. A mouse, which was called "the miller," was trained to turn the windmill by walking on a tread wheel, with some corn just beyond his reach! All through life, he was exceedingly kind to animals, and could never tolerate shooting or hunting for sport. He objected to one of his nephews, when praised in his presence, "that he loved killing of birds," and this was sufficient to win his disesteem. It is probable, therefore, that the little mouse was kindly cared for by the young experimenter.
+
+He also made a water clock, about four feet high, with a dial-plate at the top, with figures of the hours. The index was turned by a piece of wood, which either fell or rose by water dropping. Every morning the lad supplied his clock with the proper amount of water.
+
+Besides these, he invented a four-wheeled carriage, which was moved with a handle by the person who sat in it. For his boy friends, he made lanterns of "crimpled paper" with a candle inside, to light them to school in the dark winter mornings, and paper kites of the best form and proportion. In dark nights he tied the lanterns to the tails of his kites, and ignorant people sometimes mistook them for comets!
+
+On the manor-house at Woolsthorpe he carved sun-dials, which were visible a century later. He was a "sober, silent, and thinking lad," who was always hammering in his room, or making drawings with his pen and pencil, designing with charcoal on his walls, birds, animals, ships, and mathematical diagrams.

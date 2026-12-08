@@ -1,0 +1,26 @@
+```json
+{
+  "facts": [
+    {
+      "name": "Sir Isaac Newton",
+      "description": "He made a windmill and placed it on the top of his home, the wind putting it in motion. "
+    },
+    {
+      "name": "Sir Isaac Newton",
+      "description": "When there was no wind, a novel expedient was resorted to. "
+    },
+    {
+      "name": "Sir Isaac Newton",
+      "description": "A mouse, which was called 'the miller,' was trained to turn the windmill by walking on a tread wheel, with some corn just beyond his reach!"
+    },
+    {
+      "name": "Sir Isaac Newton",
+      "description": "All through life, he was exceedingly kind to animals, and could never tolerate shooting or hunting for sport."
+    },
+    {
+      "name": "Sir Isaac Newton",
+      "description": "It is probable, therefore, that the little mouse was kindly cared for by the young experimenter."
+    }
+  ]
+}
+```
